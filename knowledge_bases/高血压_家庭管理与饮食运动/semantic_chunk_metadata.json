@@ -1,0 +1,82 @@
+[
+    {
+        "id": "chunk0",
+        "chunk": "标题：高血压：家庭管理、饮食运动与复诊建议（知识库样例） 版本：2026-04 适用场景：慢病管理、家庭医生助手、健康咨询 重要声明：本文件仅供科普，不替代医生面诊和个体化治疗",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk1",
+        "chunk": "一、高血压是什么？ 高血压是指血压持续升高",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk2",
+        "chunk": "很多患者平时没有明显症状，因此常被称为“沉默的风险因素”",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk3",
+        "chunk": "长期控制不佳，会增加脑卒中、心梗、心衰、肾损伤等风险",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk4",
+        "chunk": "二、高血压常见危险因素 1. 年龄增长 2. 家族史 3. 高盐饮食 4. 超重或肥胖 5. 缺乏运动 6. 吸烟 7. 饮酒过量 8. 睡眠不足或长期压力较大 9. 合并糖尿病、肾病、血脂异常等 三、家庭血压监测怎么做？ 1. 选择上臂式电子血压计 2. 测量前安静休息5分钟 3. 测量前30分钟避免吸烟、饮酒、咖啡和剧烈运动 4. 坐位测量，背部有支撑，双脚平放 5. 袖带位置与心脏大致同高 6. 连测2次，间隔1分钟，记录平均值 7. 连续多日记录，复诊时带给医生看 四、饮食上怎么做更实用？ 1. 控盐是重点，少吃腌制、加工食品和重口味外卖 2. 多吃蔬菜、水果、全谷物、豆类 3. 适量摄入低脂奶、鱼类、坚果 4. 控制油炸、高糖饮料和高热量零食 5. 如果超重，减重往往有助于降压 6. 饮酒要节制，不要把“少量喝酒”当成保健手段 五、运动建议 1. 以中等强度有氧运动为主，如快走、骑车、游泳 2. 目标是长期坚持，而不是短期突击 3. 平时久坐的人，可从低强度开始逐步增加 4. 运动中若出现胸闷、胸痛、头晕、明显心悸，应立即停止并就医评估 六、关于用药的常见问题 问题1：血压正常了，可以停药吗？ 回答：不要自行停药",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk5",
+        "chunk": "血压正常往往是治疗有效的结果，停药后可能再次升高",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk6",
+        "chunk": "高血压很多时候没有症状，但风险会在长期累积",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk7",
+        "chunk": "问题3：中药、保健品能替代降压药吗？ 回答：不能把保健品当作标准治疗替代方案",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk8",
+        "chunk": "问题4：早上高还是晚上高更危险？ 回答：不同人的波动模式不一样，持续异常、晨峰明显或控制不稳都值得重视，关键是规范监测和医生评估",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    },
+    {
+        "id": "chunk9",
+        "chunk": "七、什么时候需要尽快就医？ 1. 血压明显升高并伴剧烈头痛 2. 出现胸痛、呼吸困难 3. 出现口角歪斜、说话不清、单侧肢体无力 4. 出现视力明显下降 5. 出现意识模糊、抽搐等严重症状 八、适合知识库召回的关键词 高血压、家庭监测、控盐、减重、运动、复诊、降压药、头痛、胸痛、卒中预警 参考来源 1. CDC: Preventing High Blood Pressure 2. CDC: Managing High Blood Pressure 3. CDC: About High Blood Pressure 4. WHO: Hypertension",
+        "method": "semantic_chunk",
+        "source_file": "02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\66d24919059f2753221b4d8d7f49651926eb7337e13853398720f63c8c1fcc90\\02_高血压_家庭管理与饮食运动_知识库样例.txt",
+        "knowledge_base": "高血压_家庭管理与饮食运动"
+    }
+]

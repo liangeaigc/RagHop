@@ -1,0 +1,21 @@
+.env
+.venv/
+.gradio/
+__pycache__/
+*.py[cod]
+
+output/
+output_files/
+*.tmp
+*.temp
+
+# Runtime indexes and generated vector data
+*.index
+*_vector.json
+semantic_chunk_output.json
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

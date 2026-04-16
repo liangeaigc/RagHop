@@ -1,0 +1,98 @@
+[
+    {
+        "id": "chunk0",
+        "chunk": "标题：2型糖尿病：症状、检查、治疗与日常管理（知识库样例） 版本：2026-04 适用场景：慢病管理、健康科普、问答型知识库 重要声明：以下内容仅供科普，不替代医生面诊、化验和处方",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk1",
+        "chunk": "一、什么是2型糖尿病？ 2型糖尿病是最常见的糖尿病类型",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk2",
+        "chunk": "核心问题通常是“胰岛素抵抗”以及胰岛素分泌逐渐不足，导致血糖长期升高",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk3",
+        "chunk": "早期不少人症状不明显，往往在体检时才发现异常",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk4",
+        "chunk": "二、常见症状有哪些？ 1. 口渴明显、喝水增多 2. 尿频，尤其夜尿增多 3. 容易疲劳、乏力 4. 饥饿感增强 5. 视物模糊 6. 手脚麻木或刺痛 7. 小伤口不容易愈合 8. 体重不明原因下降 三、哪些人更需要警惕？ 1. 超重或肥胖 2. 久坐、缺乏运动 3. 有糖尿病家族史 4. 曾被提示血糖偏高或糖尿病前期 5. 合并高血压、血脂异常、脂肪肝等代谢问题 6. 妊娠期曾有高血糖史的人群 四、一般会做哪些检查？ 1. 空腹血糖 2. 糖化血红蛋白（HbA1c） 3. 口服葡萄糖耐量试验（OGTT） 4. 尿常规、尿白蛋白/肌酐比 5. 血脂、肝肾功能 6. 眼底、足部、神经并发症筛查 五、治疗通常包括哪些方面？ 1. 生活方式干预 - 控制总热量和精制糖摄入 - 规律进餐，少喝含糖饮料 - 增加蔬菜、全谷物、优质蛋白 - 每周坚持规律运动 2. 药物治疗 - 常见口服降糖药由医生根据病情选择 - 部分患者需要注射类药物或胰岛素 3. 并发症管理 - 同时管理血压、血脂、体重、吸烟等危险因素 4. 自我监测 - 按医生建议监测血糖 - 记录饮食、运动、药物和异常症状 六、患者最常问的几个问题 问题1：2型糖尿病能不能逆转？ 回答：部分人在早期通过明显减重、饮食调整和规律运动，血糖可以恢复到接近正常水平，但这不代表可以完全忽视复发风险，仍要长期随访",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk5",
+        "chunk": "问题2：只要不吃甜食就行吗？ 回答：不行",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk6",
+        "chunk": "总热量、主食量、精制碳水比例、饮料、零食、体重和运动都同样重要",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk7",
+        "chunk": "问题3：血糖高一点但没症状，需要治疗吗？ 回答：需要评估",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk8",
+        "chunk": "糖尿病早期可能没有明显不适，但长期高血糖会增加眼、肾、神经和心脑血管并发症风险",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk9",
+        "chunk": "问题4：运动是不是越猛越好？ 回答：不是",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk10",
+        "chunk": "合并心血管疾病、足部问题或血糖波动较大时，应先咨询医生",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    },
+    {
+        "id": "chunk11",
+        "chunk": "七、日常管理建议 1. 固定复诊时间，不要凭感觉停药 2. 学会查看食品标签 3. 控制体重和腰围 4. 做好足部护理，避免烫伤、磨伤 5. 定期做眼底和肾功能筛查 6. 出现低血糖症状时及时处理 八、这些情况建议尽快就医 1. 血糖持续很高并伴明显口渴、呕吐、乏力 2. 出现意识模糊、呼吸异常 3. 伤口感染、久不愈合 4. 视力突然明显下降 5. 反复低血糖或低血糖后无法自行缓解 参考来源 1. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK): Type 2 Diabetes 2. NIDDK: Symptoms & Causes of Diabetes 3. CDC: About Type 2 Diabetes",
+        "method": "semantic_chunk",
+        "source_file": "01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\88414d7c2e664d6d30592a86c7687ff74b6ad3e6802c342d5636a7d0b96e30a9\\01_2型糖尿病_症状检查治疗_知识库样例.txt",
+        "knowledge_base": "default"
+    }
+]

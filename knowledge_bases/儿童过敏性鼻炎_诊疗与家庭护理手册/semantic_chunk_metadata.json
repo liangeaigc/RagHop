@@ -1,0 +1,90 @@
+[
+    {
+        "id": "chunk0",
+        "chunk": "医疗知识库导入样例 儿童过敏性鼻炎：诊疗与家庭护理手册 适合导入医疗知识库的手册型样例文档｜版本 2026-04 重要声明：本手册仅供科普和知识库构建演示使用，不替代儿科、耳鼻喉科或变态反应专科医生的诊疗意见",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk1",
+        "chunk": "1. 疾病概述 儿童过敏性鼻炎常见表现为反复打喷嚏、清水样鼻涕、鼻痒、鼻塞，部分孩子还会合并眼痒、流泪、揉鼻、张口呼吸或睡眠受影响",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk2",
+        "chunk": "判断是否为过敏性鼻炎，通常需要结合症状特点、发作时间、家庭过敏史、过敏原接触情况，以及必要时的专科检查综合评估",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk3",
+        "chunk": "2. 常见症状与线索 • 连续打喷嚏，尤其在晨起、接触灰尘、花粉或宠物后更明显 • 清水鼻涕较多，鼻痒明显，常揉鼻子或频繁挖鼻 • 鼻塞影响睡眠，出现张口呼吸、打鼾或注意力下降 • 伴眼痒、流泪、眼红，提示可能有过敏性结膜炎 • 若长期鼻塞、耳闷、咳嗽或喘息，需要评估是否合并鼻窦炎、腺样体肥大或哮喘 3. 家庭护理重点 • 尽量识别并减少诱因接触，如花粉、尘螨、宠物皮屑、霉菌、烟雾等 • 保持卧室清洁，规律清洗床品，必要时减少毛绒玩具堆积 • 鼓励孩子在花粉高峰季节回家后洗脸、洗手、清理鼻腔周围分泌物 • 在医生指导下进行鼻腔冲洗，有助于减少分泌物和过敏原残留 • 不要长期依赖收缩血管类鼻喷剂，以免出现反跳性鼻塞 4. 常见治疗方式（科普口径） 治疗目标通常包括减轻鼻塞、流涕、打喷嚏、鼻痒和眼部不适，改善睡眠、学习和日常生活质量",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk4",
+        "chunk": "5. 什么时候建议就医 • 症状持续反复，已经影响睡眠、学习或白天精神状态 • 鼻塞明显，长期张口呼吸、打鼾，怀疑合并腺样体问题 • 出现喘息、反复咳嗽，需评估是否合并哮喘 • 流黄脓鼻涕、发热、脸痛，需排查感染或鼻窦炎 • 自行用药后效果差，或家长担心用药安全性时 6. 家长常问 FAQ 问：孩子总是清水鼻涕，就是感冒吗？ 答：不一定",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk5",
+        "chunk": "若反复发作、伴鼻痒、喷嚏、眼痒，且与环境接触有关，更要考虑过敏性鼻炎",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk6",
+        "chunk": "问：鼻喷激素会不会影响孩子发育？ 答：规范选择和使用时，很多家长担心会被高估，但仍应遵医嘱、按推荐剂量和疗程使用，并按时复诊",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk7",
+        "chunk": "问：能不能只靠空气净化器解决？ 答：不能把单一设备当成全部治疗",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk8",
+        "chunk": "环境控制、规范用药和复诊评估往往需要一起做",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk9",
+        "chunk": "问：什么时候考虑做过敏原相关检查？ 答：当症状持续、反复，或需要进一步明确诱因、调整管理方案时，医生可能会建议检查",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    },
+    {
+        "id": "chunk10",
+        "chunk": "7. 参考来源 • MedlinePlus Medical Encyclopedia: Allergic rhinitis • MedlinePlus Patient Instructions: Allergic rhinitis - self-care • AAAAI: Hay Fever / Rhinitis Symptoms, Diagnosis, Management & Treatment [Table 1] 用途：儿科过敏问答、就医咨询、家庭护理 [Table 2] 治疗方式 | 适用场景 | 知识库检索提示 鼻用糖皮质激素 | 鼻塞、鼻痒、喷嚏、流涕较明显时常作为基础治疗之一 | 通常被认为是治疗过敏性鼻炎非常有效的一类药物，需按医嘱规范使用 口服或鼻用抗组胺药 | 喷嚏、流涕、鼻痒、眼痒较明显时常用 | 对部分孩子起效较快，但不同药物嗜睡等副作用不同 鼻腔冲洗 | 辅助清洁鼻腔、减少分泌物和刺激物 | 更适合作为辅助措施，注意操作方式和孩子耐受度 免疫治疗 | 症状重、反复发作、常规治疗效果不佳时由专科评估 | 属于专科治疗，不是所有孩子都适合",
+        "method": "semantic_chunk",
+        "source_file": "05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\269262542e9454ea2ed4024bd86d4900e76a56f4cc89c208d62c9f081a925dfe\\05_儿童过敏性鼻炎_诊疗与家庭护理手册.docx",
+        "knowledge_base": "儿童过敏性鼻炎_诊疗与家庭护理手册"
+    }
+]

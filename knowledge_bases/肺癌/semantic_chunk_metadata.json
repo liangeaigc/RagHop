@@ -1,0 +1,114 @@
+[
+    {
+        "id": "chunk0",
+        "chunk": "标题：肺癌：高危人群、早期信号、筛查与就医路径（知识库样例） 版本：2026-04 适用场景：肿瘤早筛、就医咨询、健康管理 重要声明：以下内容仅用于科普和知识库测试，不用于替代专业肿瘤诊疗",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk1",
+        "chunk": "一、为什么很多人关心肺癌筛查？ 肺癌早期可能没有明显症状，等到出现持续咳嗽、咯血、胸痛等表现时，病情可能已经进展",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk2",
+        "chunk": "因此，对高危人群进行规范筛查，比“等有症状再检查”更有意义",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk3",
+        "chunk": "二、哪些人属于肺癌筛查高危人群？ 通用科普口径中，通常重点关注以下人群： 1. 年龄较大 2. 有长期吸烟史 3. 现在仍吸烟，或戒烟时间不太久 4. 既往有相关职业暴露或肺部疾病史者需由医生进一步评估 三、目前常提到的筛查方式是什么？ 对符合条件的高危人群，低剂量螺旋CT（LDCT）是常见的筛查方式",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk4",
+        "chunk": "是否启动筛查、多久复查一次，应结合年龄、吸烟量、戒烟年限和整体健康状态判断",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk5",
+        "chunk": "四、典型筛查条件（常见国际推荐口径） 1. 年龄大约在50—80岁 2. 累计吸烟史达到20包年或以上 3. 当前吸烟，或戒烟未满15年 说明：最终是否符合筛查条件，仍要以医生评估和当地指南为准",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk6",
+        "chunk": "五、早期可能出现哪些警示信号？ 1. 持续咳嗽或原有咳嗽性质改变 2. 咯血或痰中带血 3. 不明原因胸痛 4. 气短、喘憋 5. 体重下降、乏力 6. 反复肺部感染 六、哪些误区要避免？ 问题1：没有症状就不用管？ 回答：不对",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk7",
+        "chunk": "高危人群即使没有症状，也可能从筛查中获益",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk8",
+        "chunk": "问题2：普通胸片就够了吗？ 回答：对筛查来说，LDCT和普通胸片不是一回事，不能简单替代",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk9",
+        "chunk": "问题3：筛查一次正常，就永远没事？ 回答：不对",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk10",
+        "chunk": "符合高危条件的人群是否需要年度筛查，应由医生持续评估",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk11",
+        "chunk": "问题4：发现肺结节就一定是肺癌吗？ 回答：不是",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk12",
+        "chunk": "肺结节可能由炎症、瘢痕等多种原因引起，需要结合大小、形态、变化趋势和医生判断",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    },
+    {
+        "id": "chunk13",
+        "chunk": "七、建议的就医路径 1. 先判断自己是否属于高危人群 2. 带上吸烟史、既往检查结果就诊 3. 由呼吸科、胸外科或肿瘤相关专科评估是否需要LDCT 4. 若发现结节，按医生建议随访，不要自行过度恐慌或盲目治疗 八、这些情况不宜拖延 1. 咯血 2. 胸痛持续或加重 3. 明显气促 4. 体重快速下降 5. 影像提示异常且复查时间已到 参考来源 1. USPSTF: Recommendation: Lung Cancer Screening 2. National Cancer Institute (NCI): Lung Cancer Screening / NLST Q&A 3. National Cancer Institute: Progress Report on Lung Cancer Detection",
+        "method": "semantic_chunk",
+        "source_file": "03_肺癌_知识库样例.txt",
+        "source_path": "C:\\Users\\Administrator\\AppData\\Local\\Temp\\gradio\\de360c5929b7572dac6d59f8286a25e3f41327e45337d443f17e96f0a36083b6\\03_肺癌_知识库样例.txt",
+        "knowledge_base": "肺癌"
+    }
+]
